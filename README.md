@@ -24,14 +24,14 @@ IP-based country lookup used to show the correct local emergency numbers (see [P
 <!-- LIVE_DEMO_START -->
 🚀 **Live site:** https://charles2ke.github.io/basa/
 
-**Latest deployment run:** https://github.com/charles2ke/basa/actions/runs/35666508086
+**Latest deployment run:** https://github.com/charles2ke/basa/actions/runs/47502057874
 <!-- LIVE_DEMO_END -->
 
 ## CI/CD Status
 <!-- BUILD_STATUS_START -->
 ![Build Status](https://github.com/charles2ke/basa/actions/workflows/ci.yml/badge.svg)
 
-**Last Automated Update:** Mon, 21 Sep 2026 23:14:39 GMT
+**Last Automated Update:** Sat, 05 Dec 2026 09:02:20 GMT
 <!-- BUILD_STATUS_END -->
 
 ## Test Coverage Metrics
@@ -41,9 +41,9 @@ IP-based country lookup used to show the correct local emergency numbers (see [P
 | Metric | Total | Covered | Percentage |
 | :--- | :---: | :---: | :---: |
 | **Lines** | 1507 | 1490 | 98.87% |
-| **Statements** | 1644 | 1598 | 97.2% |
-| **Functions** | 203 | 195 | 96.05% |
-| **Branches** | 780 | 676 | 86.66% |
+| **Statements** | 1644 | 1597 | 97.14% |
+| **Functions** | 203 | 194 | 95.56% |
+| **Branches** | 780 | 679 | 87.05% |
 <!-- COVERAGE_END -->
 
 ## Quick Start
